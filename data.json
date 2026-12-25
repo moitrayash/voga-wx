@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-25T14:40:34.424Z",
+ "generatedAt": "2026-12-25T20:07:24.072Z",
  "station": "VOGA",
- "metar": "METAR VOGA 251430Z 33003KT 3000 HZ FEW020 SCT080 28/21 Q1013 NOSIG",
+ "metar": "METAR VOGA 252000Z 34003KT 3000 HZ SCT080 26/22 Q1014 NOSIG",
  "notams": [],
  "notamError": "Error: NOTAM HTTP 403"
 }
